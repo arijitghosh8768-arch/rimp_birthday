@@ -43,8 +43,8 @@ export default function Intro({ onEnter }) {
 
       {step >= 4 && (
         <div style={styles.finalReveal}>
-          <h1 className="serif-heading" style={styles.revealHeading}>HER 21</h1>
-          <p style={styles.revealSub}>A collection of memories, chaos, and a bond built over 21 years.</p>
+          <h1 className="serif-heading" style={styles.revealHeading}>HER 20</h1>
+          <p style={styles.revealSub}>A collection of memories, chaos, and a bond built over 20 years.</p>
           <button 
             onClick={onEnter} 
             className="enter-btn"

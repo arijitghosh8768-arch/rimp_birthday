@@ -10,7 +10,7 @@ export default function Letter() {
         <span style={styles.eyebrow}>EXHIBITION SECTION V</span>
         <h2 className="serif-heading" style={styles.title}>The Birthday Letter</h2>
         <p style={styles.introText}>
-          A private brotherly message for your 21st milestones. Click the seal to open.
+          A private brotherly message for your 20th milestones. Click the seal to open.
         </p>
       </div>
 
@@ -23,7 +23,7 @@ export default function Letter() {
             </div>
             <div style={styles.envelopeAddress}>
               <span style={styles.addressLine}>To: My Sister</span>
-              <span style={styles.addressLineSub}>On Her 21st Birthday</span>
+              <span style={styles.addressLineSub}>On Her 20th Birthday</span>
             </div>
           </div>
         ) : (
@@ -38,7 +38,7 @@ export default function Letter() {
               <div style={styles.letterBody}>
                 <h3 className="serif-heading" style={styles.greeting}>Dear Sis,</h3>
                 <p>
-                  Today you turn 21. That means you've officially survived 21 years of my bad jokes, stolen Lego blocks, and constant teasing. More importantly, it means I've spent 21 years watching you grow from a loud, tiny baby into a brilliant, ambitious, and incredibly strong person.
+                  Today you turn 20. That means you've officially survived 20 years of my bad jokes, stolen Lego blocks, and constant teasing. More importantly, it means I've spent 20 years watching you grow from a loud, tiny baby into a brilliant, ambitious, and incredibly strong person.
                 </p>
                 <p>
                   We don't say it often—we're far better at arguing about who got more chocolate or who gets the car—but I am immensely proud of the person you have become. You navigate life with a fierce independence and a kindness that you don't even realize you display.

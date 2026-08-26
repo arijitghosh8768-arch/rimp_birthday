@@ -24,7 +24,7 @@ export default function Hero() {
       <div ref={headingRef} style={styles.content}>
         <span style={styles.eyebrow}>AN ARCHIVE OF GROWING UP TOGETHER</span>
         <h1 className="serif-heading" style={styles.headingH1}>HER</h1>
-        <h1 className="serif-heading" style={styles.headingH2}>21</h1>
+        <h1 className="serif-heading" style={styles.headingH2}>20</h1>
         <p style={styles.subtitle}>
           *A collection of memories, chaos, laughter, fights and everything in between.*
         </p>
@@ -36,7 +36,7 @@ export default function Hero() {
           </div>
           <div style={styles.metaBlock}>
             <span style={styles.metaLabel}>FEATURING</span>
-            <span style={styles.metaVal}>21 Years of Stories</span>
+            <span style={styles.metaVal}>20 Years of Stories</span>
           </div>
           <div style={styles.metaBlock}>
             <span style={styles.metaLabel}>RELEASE DATE</span>

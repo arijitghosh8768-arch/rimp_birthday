@@ -9,7 +9,7 @@ const CHAPTERS_DATA = [
     date: "August 2005",
     location: "Home Town Hospital",
     caption: "The day you arrived. Red-faced, crying, and immediately taking over the household. I went from being an only child to having a shadow.",
-    details: "I remember looking at you in that cot. You were so small, and I had no idea you'd turn into the loud, chaotic force of nature you are today. 21 years later, you're still hogging all the attention."
+    details: "I remember looking at you in that cot. You were so small, and I had no idea you'd turn into the loud, chaotic force of nature you are today. 20 years later, you're still hogging all the attention."
   },
   {
     num: "02",
@@ -66,13 +66,13 @@ const CHAPTERS_DATA = [
     details: "Packing up your room made it hit home that we were actually growing up. I missed the noise, the clutter, and even the annoying habits. The house felt empty without you."
   },
   {
-    num: "21",
+    num: "20",
     title: "YOU",
     image: "/102179fd-cebb-488f-9f59-95940828bae2.jpg",
     date: "August 27, 2026",
     location: "Here & Now",
-    caption: "Happy 21st Birthday, Sis. You've grown into an incredible person, and I'm lucky to have shared this story with you.",
-    details: "Here you are at 21. Stronger, wiser, and still the same kid who stole my Legos. Keep conquering the world. I'll always have your back."
+    caption: "Happy 20th Birthday, Sis. You've grown into an incredible person, and I'm lucky to have shared this story with you.",
+    details: "Here you are at 20. Stronger, wiser, and still the same kid who stole my Legos. Keep conquering the world. I'll always have your back."
   }
 ];
 
@@ -83,7 +83,7 @@ export default function Chapters() {
     <section className="chapters-section" style={styles.section} id="chapters">
       <div style={styles.header}>
         <span style={styles.eyebrow}>EXHIBITION SECTION I</span>
-        <h2 className="serif-heading" style={styles.title}>21 Chapters of Us</h2>
+        <h2 className="serif-heading" style={styles.title}>20 Chapters of Us</h2>
         <p style={styles.introText}>
           A curated selection of defining themes, fights, trips, and memories from our shared lifetime.
         </p>

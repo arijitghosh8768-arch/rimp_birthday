@@ -15,7 +15,7 @@ const TIMELINE_EVENTS = [
   { year: "2010", title: "Teasing Phase", desc: "Fine-tuning sibling annoyance scripts and legos destruction." },
   { year: "2015", title: "Growing Up", desc: "First phone shares, school trips, and late study sessions." },
   { year: "2020", title: "Separate Paths", desc: "Different schools, matching values. The bond deepens." },
-  { year: "2026", title: "HER 21", desc: "Adulthood milestone. 21 years of memory collection." }
+  { year: "2026", title: "HER 20", desc: "Adulthood milestone. 20 years of memory collection." }
 ];
 
 export default function App() {
@@ -176,12 +176,12 @@ export default function App() {
           <span style={styles.eyebrow}>EXHIBITION SECTION VI</span>
           <h2 className="serif-heading" style={styles.futureTitle}>The Upcoming Chapters</h2>
           <p style={styles.futureDesc}>
-            We've already collected 21 years of stories. The remaining frames are yours to paint.
+            We've already collected 20 years of stories. The remaining frames are yours to paint.
           </p>
         </div>
 
         <div style={styles.framesGrid}>
-          {["22", "23", "24", "25"].map((age) => (
+          {["21", "22", "23", "24", "25"].map((age) => (
             <div key={age} style={styles.emptyFrame}>
               <span style={styles.frameNum}>{age}</span>
               <span style={styles.frameLabel}>Coming soon...</span>
@@ -213,7 +213,7 @@ export default function App() {
             <div style={styles.silhOverlay} />
           </div>
           <h2 className="serif-heading" style={styles.finalHeader}>COME BACK HERE.</h2>
-          <span style={styles.finalCardDate}>Happy 21st, Sis. ❤️</span>
+          <span style={styles.finalCardDate}>Happy 20th, Sis. ❤️</span>
           <span style={styles.brotherSub}>Always your brother.</span>
         </div>
       </section>
