@@ -20,9 +20,18 @@ export default function MusicPlayer({ currentSection }) {
     if (audioRef.current) {
       audioRef.current.src = TRACKS[0].url;
       audioRef.current.load();
-      audioRef.current.play().catch(err => console.log('Audio autoplay blocked or failed', err));
+      if (isPlaying) {
+        const playPromise = audioRef.current.play();
+        if (playPromise !== undefined) {
+          playPromise.catch(err => {
+            console.log('Audio autoplay blocked or failed', err);
+            // Fallback: If autoplay fails, set state to false so UI is in sync
+            setIsPlaying(false);
+          });
+        }
+      }
     }
-  }, []);
+  }, [isPlaying]);
 
   const togglePlay = () => {
     if (!audioRef.current) return;
@@ -42,7 +51,7 @@ export default function MusicPlayer({ currentSection }) {
 
   return (
     <div className="music-player-container" style={styles.container}>
-      <audio ref={audioRef} loop />
+      <audio ref={audioRef} loop autoPlay playsInline />
       <div style={styles.trackInfo}>
         <span style={styles.trackLabel}>♫ SOUNDTRACK</span>
         <span style={styles.trackName}>{TRACKS[0].name}</span>
