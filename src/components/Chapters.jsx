@@ -5,7 +5,7 @@ const CHAPTERS_DATA = [
   {
     num: "01",
     title: "The Little One",
-    image: "https://images.unsplash.com/photo-1502082553048-f009c37129b9?q=80&w=600&auto=format&fit=crop",
+    image: "/102179fd-cebb-488f-9f59-95940828bae2.jpg",
     date: "August 2005",
     location: "Home Town Hospital",
     caption: "The day you arrived. Red-faced, crying, and immediately taking over the household. I went from being an only child to having a shadow.",
@@ -14,7 +14,7 @@ const CHAPTERS_DATA = [
   {
     num: "02",
     title: "Professional Annoyer",
-    image: "https://images.unsplash.com/photo-1484820540004-14229fe36ca4?q=80&w=600&auto=format&fit=crop",
+    image: "/1848ecf0-d410-49d8-8d35-99d10575159c.jpg",
     date: "July 2010",
     location: "Living Room Floor",
     caption: "Your secret talent was perfected early: clicking pens, repeating what I said, and breaking my Lego sets with perfect timing.",
@@ -23,7 +23,7 @@ const CHAPTERS_DATA = [
   {
     num: "03",
     title: "Partner in Crime",
-    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=600&auto=format&fit=crop",
+    image: "/4fa3067c-d856-41b7-b4ab-09a8a358989c.jpg",
     date: "December 2014",
     location: "Grandma's Kitchen",
     caption: "Who stole the chocolate cookies? Sibling alliance protocol was simple: deny everything, blame the dog.",
@@ -32,7 +32,7 @@ const CHAPTERS_DATA = [
   {
     num: "04",
     title: "Our First Big Fight",
-    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=600&auto=format&fit=crop",
+    image: "/548ff727-7453-413f-91b5-5c5ccf87ae27.jpg",
     date: "April 2016",
     location: "Backyard Garden",
     caption: "The legendary Battle of the Garden Hose. We didn't speak for two days over who gets to water the plants first.",
@@ -41,7 +41,7 @@ const CHAPTERS_DATA = [
   {
     num: "05",
     title: "The Family Chaos",
-    image: "https://images.unsplash.com/photo-1543807535-eceef0bc6599?q=80&w=600&auto=format&fit=crop",
+    image: "/a85749e7-3e01-4757-818e-33c8213ec458.jpg",
     date: "October 2018",
     location: "Annual Reunion Trip",
     caption: "Surviving the extended family road trip together. Shared eye rolls are the glue of sibling bonds.",
@@ -50,7 +50,7 @@ const CHAPTERS_DATA = [
   {
     num: "06",
     title: "The Shared Laughs",
-    image: "https://images.unsplash.com/photo-1516624683217-bf02fc6b6b7c?q=80&w=600&auto=format&fit=crop",
+    image: "/ad906254-1ec5-47a6-b318-912417d560bb.jpg",
     date: "March 2021",
     location: "Midnight Drive",
     caption: "Laughing until our stomachs hurt over an inside joke that makes absolutely zero sense to anyone else.",
@@ -59,7 +59,7 @@ const CHAPTERS_DATA = [
   {
     num: "07",
     title: "The Big Move",
-    image: "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600&auto=format&fit=crop",
+    image: "/e7b73a97-c7c9-4767-b730-1f4817fbcbfd.jpg",
     date: "September 2024",
     location: "College Dorm",
     caption: "Watching you load your life into cardboard boxes. Suddenly the house was very quiet.",
@@ -68,7 +68,7 @@ const CHAPTERS_DATA = [
   {
     num: "21",
     title: "YOU",
-    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=600&auto=format&fit=crop",
+    image: "/102179fd-cebb-488f-9f59-95940828bae2.jpg",
     date: "August 27, 2026",
     location: "Here & Now",
     caption: "Happy 21st Birthday, Sis. You've grown into an incredible person, and I'm lucky to have shared this story with you.",

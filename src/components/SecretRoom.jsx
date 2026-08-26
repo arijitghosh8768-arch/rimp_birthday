@@ -4,17 +4,17 @@ import { Lock, Unlock, Eye, HelpCircle } from 'lucide-react';
 const MEMES_DATA = [
   {
     title: "The Ultimate Faceplant",
-    url: "https://images.unsplash.com/photo-1531804055935-76f44d7c3621?q=80&w=600&auto=format&fit=crop",
+    url: "/1848ecf0-d410-49d8-8d35-99d10575159c.jpg",
     desc: "That time you tried to jump over a puddle during the road trip and ended up ankle-deep in mud."
   },
   {
     title: "Sleeping Beauty?",
-    url: "https://images.unsplash.com/photo-1541855492-581f618f69a0?q=80&w=600&auto=format&fit=crop",
+    url: "/4fa3067c-d856-41b7-b4ab-09a8a358989c.jpg",
     desc: "Catching you sleeping with your mouth wide open on the plane ride to Arizona."
   },
   {
     title: "Anger Issues",
-    url: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop",
+    url: "/548ff727-7453-413f-91b5-5c5ccf87ae27.jpg",
     desc: "Your expression when I took the last slice of garlic bread. Absolute murder in your eyes."
   }
 ];

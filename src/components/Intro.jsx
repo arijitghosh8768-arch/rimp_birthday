@@ -122,7 +122,7 @@ const styles = {
   photoSilhouette: {
     width: '100%',
     height: '100%',
-    backgroundImage: `url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop')`,
+    backgroundImage: `url('/102179fd-cebb-488f-9f59-95940828bae2.jpg')`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     filter: 'grayscale(100%) contrast(110%) brightness(80%)',

@@ -420,7 +420,7 @@ const styles = {
     height: '270px',
     borderRadius: '4px',
     overflow: 'hidden',
-    backgroundImage: `url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=600&auto=format&fit=crop')`,
+    backgroundImage: `url('/102179fd-cebb-488f-9f59-95940828bae2.jpg')`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     filter: 'grayscale(100%) brightness(55%) contrast(120%)',
@@ -487,7 +487,7 @@ const styles = {
   },
   eggSubImg: {
     height: '200px',
-    backgroundImage: `url('https://images.unsplash.com/photo-1518887570146-0612132dd618?q=80&w=600&auto=format&fit=crop')`,
+    backgroundImage: `url('/102179fd-cebb-488f-9f59-95940828bae2.jpg')`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     borderRadius: '4px',

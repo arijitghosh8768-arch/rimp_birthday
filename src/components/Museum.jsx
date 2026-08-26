@@ -9,7 +9,7 @@ const MUSEUM_ITEMS = [
     title: "The Sandbox Kingdom",
     date: "10 June 2009",
     location: "Backyard Sandbox",
-    image: "https://images.unsplash.com/photo-1596464716127-f2a82984de30?q=80&w=600&auto=format&fit=crop",
+    image: "/102179fd-cebb-488f-9f59-95940828bae2.jpg",
     desc: "A rare document of when we managed to build a sandcastle together instead of kicking each other's sandcastles down."
   },
   {
@@ -17,7 +17,7 @@ const MUSEUM_ITEMS = [
     title: "Cake Face Incident",
     date: "22 August 2012",
     location: "Birthday Party",
-    image: "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?q=80&w=600&auto=format&fit=crop",
+    image: "/1848ecf0-d410-49d8-8d35-99d10575159c.jpg",
     desc: "You blew out the candles and immediately shoved my face into the icing. The absolute horror."
   },
   {
@@ -25,7 +25,7 @@ const MUSEUM_ITEMS = [
     title: "Lost in the Woods",
     date: "14 July 2018",
     location: "Pine National Park",
-    image: "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=600&auto=format&fit=crop",
+    image: "/4fa3067c-d856-41b7-b4ab-09a8a358989c.jpg",
     desc: "We took a 'shortcut' recommended by me. Two hours later we were running from mosquitoes and debating who gets eaten first."
   },
   {
@@ -33,7 +33,7 @@ const MUSEUM_ITEMS = [
     title: "Matching Sweaters Day",
     date: "25 December 2019",
     location: "Living Room Hearth",
-    image: "https://images.unsplash.com/photo-1544982503-9f984c14501a?q=80&w=600&auto=format&fit=crop",
+    image: "/548ff727-7453-413f-91b5-5c5ccf87ae27.jpg",
     desc: "Grandma made us wear matching green wool sweaters. Our faces speak a thousand words of mutual suffering."
   },
   {
@@ -41,7 +41,7 @@ const MUSEUM_ITEMS = [
     title: "Sunset Over the Pier",
     date: "05 May 2023",
     location: "Santa Monica Pier",
-    image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=600&auto=format&fit=crop",
+    image: "/a85749e7-3e01-4757-818e-33c8213ec458.jpg",
     desc: "A perfect afternoon of arcade games, cold drinks, and watching the sun set over the horizon. No fights, just peace."
   },
   {
@@ -49,7 +49,7 @@ const MUSEUM_ITEMS = [
     title: "The Unfinished Painting",
     date: "18 January 2025",
     location: "Home Studio",
-    image: "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=600&auto=format&fit=crop",
+    image: "/ad906254-1ec5-47a6-b318-912417d560bb.jpg",
     desc: "We tried a DIY paint night. I got blue paint on your shirt, you threw yellow water at me. The canvas remains half blank."
   }
 ];

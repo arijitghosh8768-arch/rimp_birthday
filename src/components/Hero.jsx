@@ -72,7 +72,7 @@ const styles = {
     left: 0,
     width: '100%',
     height: '100%',
-    backgroundImage: `url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=1200&auto=format&fit=crop')`,
+    backgroundImage: `url('/102179fd-cebb-488f-9f59-95940828bae2.jpg')`,
     backgroundSize: 'cover',
     backgroundPosition: 'center 30%',
     filter: 'brightness(45%) contrast(105%) grayscale(40%)',
