@@ -32,7 +32,7 @@ export default function SecretRoom() {
       setIsUnlocked(true);
       setErrorMsg('');
     } else {
-      setErrorMsg('Incorrect. Hint: Enter in DD.MM.YYYY format.');
+      setErrorMsg('Incorrect. Hint: Enter in DD/MM/YYYY format.');
     }
   };
 
@@ -57,7 +57,7 @@ export default function SecretRoom() {
             <form onSubmit={handleUnlock} style={styles.form}>
               <input 
                 type="text" 
-                placeholder="DD.MM.YYYY" 
+                placeholder="DD/MM/YYYY" 
                 value={password}
                 onChange={e => setPassword(e.target.value)}
                 style={styles.input}
