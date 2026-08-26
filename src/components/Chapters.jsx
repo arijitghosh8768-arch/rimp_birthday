@@ -5,7 +5,7 @@ const CHAPTERS_DATA = [
   {
     num: "01",
     title: "The Little One",
-    image: "/102179fd-cebb-488f-9f59-95940828bae2.jpg",
+    image: "/new_intro_image.png",
     date: "August 2005",
     location: "Home Town Hospital",
     caption: "The day you arrived. Red-faced, crying, and immediately taking over the household. I went from being an only child to having a shadow.",
