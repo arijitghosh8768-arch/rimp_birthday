@@ -28,7 +28,7 @@ export default function SecretRoom() {
     e.preventDefault();
     const cleanPwd = password.replace(/[-\s/]/g, '.').trim();
     // Accept variations of 14.04.2006
-    if (cleanPwd === '14.04.2006' || cleanPwd === '14.04.06' || cleanPwd === '14/04/2006' || cleanPwd === '14-04-2006') {
+    if (cleanPwd === '14.04.2006' || cleanPwd === '14.04.06') {
       setIsUnlocked(true);
       setErrorMsg('');
     } else {
