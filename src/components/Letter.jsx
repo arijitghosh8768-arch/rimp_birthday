@@ -52,7 +52,6 @@ export default function Letter() {
                 <div style={styles.signatureBlock}>
                   <p style={styles.signature}>Always your brother,</p>
                   <p style={styles.signName}>Arijit</p>
-                  <p style={styles.signLabel}>22 years old and still figuring life out.</p>
                 </div>
               </div>
             </div>
