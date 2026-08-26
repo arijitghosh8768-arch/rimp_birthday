@@ -10,7 +10,7 @@ const TRACKS = [
 ];
 
 export default function MusicPlayer({ currentSection }) {
-  const [isPlaying, setIsPlaying] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(true);
   const [isMuted, setIsMuted] = useState(false);
   const [currentTrackIndex, setCurrentTrackIndex] = useState(0);
   const audioRef = useRef(null);
@@ -20,11 +20,9 @@ export default function MusicPlayer({ currentSection }) {
     if (audioRef.current) {
       audioRef.current.src = TRACKS[0].url;
       audioRef.current.load();
-      if (isPlaying) {
-        audioRef.current.play().catch(err => console.log('Audio autoplay blocked or failed', err));
-      }
+      audioRef.current.play().catch(err => console.log('Audio autoplay blocked or failed', err));
     }
-  }, [isPlaying]);
+  }, []);
 
   const togglePlay = () => {
     if (!audioRef.current) return;
