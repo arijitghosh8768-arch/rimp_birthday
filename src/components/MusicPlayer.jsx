@@ -3,19 +3,9 @@ import { Volume2, VolumeX, Play, Pause, SkipForward } from 'lucide-react';
 
 const TRACKS = [
   {
-    id: 'piano',
-    name: 'Shared Beginnings (Cinematic Piano)',
-    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3' // Placeholder MP3 stream
-  },
-  {
-    id: 'nostalgia',
-    name: 'Nostalgic Strings (Memory Lane)',
-    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3'
-  },
-  {
-    id: 'acoustic',
-    name: 'Lighter Laughter (Sibling Theme)',
-    url: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3'
+    id: 'birthday',
+    name: 'Happy Birthday',
+    url: '/birthday-song.mp3'
   }
 ];
 
@@ -25,34 +15,16 @@ export default function MusicPlayer({ currentSection }) {
   const [currentTrackIndex, setCurrentTrackIndex] = useState(0);
   const audioRef = useRef(null);
 
-  // Track map based on section IDs
-  useEffect(() => {
-    if (!currentSection) return;
-
-    let targetTrackIndex = 0;
-    if (['museum', 'timeline', 'classified'].includes(currentSection)) {
-      targetTrackIndex = 1; // Nostalgic
-    } else if (['court', 'chapters'].includes(currentSection)) {
-      targetTrackIndex = 2; // Lighter/Acoustic
-    } else if (['letter', 'future', 'final'].includes(currentSection)) {
-      targetTrackIndex = 0; // Back to emotional piano
-    }
-
-    if (targetTrackIndex !== currentTrackIndex) {
-      setCurrentTrackIndex(targetTrackIndex);
-    }
-  }, [currentSection]);
-
-  // Load and play track when track index changes
+  // Load and play track when page mounts
   useEffect(() => {
     if (audioRef.current) {
-      audioRef.current.src = TRACKS[currentTrackIndex].url;
+      audioRef.current.src = TRACKS[0].url;
       audioRef.current.load();
       if (isPlaying) {
         audioRef.current.play().catch(err => console.log('Audio autoplay blocked or failed', err));
       }
     }
-  }, [currentTrackIndex]);
+  }, [isPlaying]);
 
   const togglePlay = () => {
     if (!audioRef.current) return;
@@ -70,16 +42,12 @@ export default function MusicPlayer({ currentSection }) {
     setIsMuted(!isMuted);
   };
 
-  const nextTrack = () => {
-    setCurrentTrackIndex((prev) => (prev + 1) % TRACKS.length);
-  };
-
   return (
     <div className="music-player-container" style={styles.container}>
       <audio ref={audioRef} loop />
       <div style={styles.trackInfo}>
         <span style={styles.trackLabel}>♫ SOUNDTRACK</span>
-        <span style={styles.trackName}>{TRACKS[currentTrackIndex].name}</span>
+        <span style={styles.trackName}>{TRACKS[0].name}</span>
       </div>
       <div style={styles.controls}>
         <button onClick={togglePlay} style={styles.btn} title={isPlaying ? "Pause" : "Play"}>
@@ -87,9 +55,6 @@ export default function MusicPlayer({ currentSection }) {
         </button>
         <button onClick={toggleMute} style={styles.btn} title={isMuted ? "Unmute" : "Mute"}>
           {isMuted ? <VolumeX size={14} /> : <Volume2 size={14} />}
-        </button>
-        <button onClick={nextTrack} style={styles.btn} title="Next Track">
-          <SkipForward size={14} />
         </button>
       </div>
     </div>
