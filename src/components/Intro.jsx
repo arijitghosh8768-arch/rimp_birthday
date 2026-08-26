@@ -122,7 +122,7 @@ const styles = {
   photoSilhouette: {
     width: '100%',
     height: '100%',
-    backgroundImage: `url('/102179fd-cebb-488f-9f59-95940828bae2.jpg')`,
+    backgroundImage: `url('/new_intro_image.png')`,
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     filter: 'grayscale(100%) contrast(110%) brightness(80%)',
